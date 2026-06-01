@@ -1,0 +1,99 @@
+:root{
+    --background_color:#FFFFFA;
+    --section_background_color:#912F40;
+    --font_color:#080705;
+    --section_font_color:#40434E;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}  
+@media (min-width: 320px){
+    header{
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+    }
+    body{
+        background-color: var(--background_color);
+    }
+    header{
+        background-color: var(--section_background_color);
+        color: var(--font_color);
+    }
+    header>div,span{
+        position: relative;
+    }
+    div>div{
+        display: none;
+        width: 5rem;
+    }
+    
+    a:link,a:visited{
+    color: var(--section_font_color);
+    text-decoration: none;
+    border: 1px solid var(--background_color);
+    }
+
+    div:hover>div{
+        background-color:var(--section_background_color);
+        top: 10;
+        white-space: nowrap;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        
+    }
+    span>div>ul{
+        display: none;
+        list-style-type: none;
+        
+    }
+    span>div>ul>li{
+        border: 1px solid var(--background_color);
+        padding: 1rem;
+    }
+    span:hover>div>ul{
+        background-color: var(--section_background_color);
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        gap:5rem;
+        min-height: 95%;
+    }
+}
+@media(min-width:768px){
+    header{
+        display: flex;
+        gap: 1rem;
+        justify-content: space-around;
+        text-align: center;
+        align-items: center;
+        font-size: larger;
+    }
+    span{
+        position: relative;
+    }
+    span:hover>div>ul{
+        top: 0%;
+    }
+    div:hover>div{
+        width: fit-content;
+    }
+}
+
+@media (min-width:1200px) {
+    header{
+        font-size: x-large;
+    }
+    span>div>ul{
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
