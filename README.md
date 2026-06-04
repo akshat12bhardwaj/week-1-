@@ -65,4 +65,52 @@ Create a navigation bar that works across multiple screen sizes while maintainin
 
 ---
 
-Next Project: Hero Section
+## Project 2 – Product Showcase Website
+
+### Objective
+Create a responsive product showcase page that highlights products using visually appealing cards, interactive elements, and modern design practices.
+
+### Features
+- Responsive product card layout
+- Product information display
+- Hover animations and transitions
+- Modern UI design
+- Mobile-friendly layout
+- Interactive elements using JavaScript
+- Consistent spacing and alignment
+
+### Skills Practiced
+- Flexbox layouts
+- Card design
+- Responsive design
+- CSS transitions
+- UI/UX fundamentals
+- JavaScript event handling
+- DOM manipulation
+
+### Challenges Faced
+- Designing visually balanced product cards
+- Maintaining responsiveness across screen sizes
+- Creating smooth animations
+- Organizing content effectively
+- Implementing JavaScript interactions
+
+### Key Learnings
+- Building reusable card components
+- Creating responsive product layouts
+- Improving user experience with animations
+- Using JavaScript to add interactivity
+- Structuring projects with separation of HTML, CSS, and JavaScript
+
+### Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+### Status
+✅ Project 2 Completed
+
+---
+
+### Next Project
+Pricing Cards
