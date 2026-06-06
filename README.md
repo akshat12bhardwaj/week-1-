@@ -112,5 +112,54 @@ Create a responsive product showcase page that highlights products using visuall
 
 ---
 
-### Next Project
-Pricing Cards
+# Pricing Cards
+
+## Objective
+
+Create a responsive pricing card layout that clearly presents multiple pricing plans while maintaining good visual hierarchy and user experience.
+
+## Features
+
+* Multiple pricing plans
+* Responsive card layout
+* Flexbox-based alignment
+* Hover animations and transitions
+* Highlighted featured plan
+* Mobile-friendly design
+* Modern UI styling
+
+## Skills Practiced
+
+* Flexbox layouts
+* Component design
+* Responsive design
+* Visual hierarchy
+* CSS transitions
+* Hover effects
+* Media queries
+
+## Challenges Faced
+
+* Maintaining equal card dimensions
+* Creating a visually balanced layout
+* Highlighting the featured plan effectively
+* Ensuring responsiveness across devices
+* Managing spacing and alignment
+
+## Key Learnings
+
+* Building reusable card components
+* Designing effective pricing sections
+* Using Flexbox for multi-column layouts
+* Improving user experience through visual emphasis
+* Creating responsive layouts with media queries
+
+## Technologies Used
+
+* HTML5
+* CSS3
+
+## Status
+
+✅ Completed
+
